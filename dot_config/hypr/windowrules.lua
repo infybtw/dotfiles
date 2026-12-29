@@ -264,3 +264,21 @@ hl.window_rule({
     size = "(monitor_w*0.3) (monitor_h*0.7)",
     match = { class = "^(dev.twirchat.app)$" },
 })
+
+hl.window_rule({
+    name = "luciole-float",
+    float = true,
+    match = { class = "^dev\\.noctalia\\.luciole$" },
+})
+
+hl.window_rule({
+    name = "telegram-workspace",
+    workspace = "8 silent",
+    match = { class = "^(org\\.telegram\\.desktop|TelegramDesktop)$" },
+})
+
+hl.window_rule({
+    name = "discord-workspace",
+    workspace = "9 silent",
+    match = { class = "^(discord)$" },
+})

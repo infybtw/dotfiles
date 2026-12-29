@@ -170,8 +170,8 @@ hl.config({
 
 MAIN_MOD = "SUPER"
 TERMINAL = "ghostty"
-FILE_MANAGER = "nautilus"
-BROWSER = "zen-browser"
+FILE_MANAGER = "luciole"
+BROWSER = "/usr/bin/helium-browser"
 MENU = "vicinae vicinae://toggle"
 PROXY = "/home/infy/Throne/Throne"
 
