@@ -14,8 +14,12 @@ def read_meminfo_kib():
     return data
 
 
+def to_gib(kib):
+    return kib / 1024.0 / 1024.0
+
+
 def fmt_gib(kib):
-    return f"{kib / 1024.0 / 1024.0:.1f} GiB"
+    return f"{to_gib(kib):.1f} GiB"
 
 
 def main():
@@ -34,7 +38,7 @@ def main():
     )
 
     payload = {
-        "text": f"{MEM_ICON} {percent:.0f}%",
+        "text": f"{MEM_ICON} {to_gib(used):.1f}<small>GiB</small>",
         "tooltip": tooltip,
     }
     print(json.dumps(payload, ensure_ascii=False))

@@ -1,14 +1,18 @@
 background = #111827
 background-opacity = 0.9
 background-blur = 20
-font-family = "JetBrains Mono"
+font-family = "Maple Mono NF"
 font-size = 12
 window-padding-x = 8
 window-padding-y = 8
 window-padding-balance = true
 confirm-close-surface = false
+clipboard-paste-protection = false
 cursor-style = block
 cursor-style-blink = false
 mouse-hide-while-typing = true
 window-decoration = false
 command = zsh
+shell-integration = zsh
+keybind = ctrl+shift+key_v=paste_from_clipboard
+term = xterm-256color

@@ -19,6 +19,7 @@
       "system_info": false
    },
    "favorites": [
+      "applications:Throne",
       "applications:btop",
       "applications:spotify-launcher",
       "applications:steam",
@@ -49,6 +50,9 @@
       },
       "applications": {
          "entrypoints": {
+            "appimagekit_1ec55ad91c902954218ca41f998ea828-Ardia": {
+               "shortcut": "super+B"
+            },
             "avahi-discover": {
                "enabled": false
             },
